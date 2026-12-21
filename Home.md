@@ -1,1 +1,19 @@
-Welcome to the caphe wiki!
+# Caphe documentation
+
+- [Scanner adapters](adapters)
+- [Architecture](architecture)
+- [Audit command](audit)
+- [Benchmarking](benchmarking)
+- [Command reference](cli)
+- [Cluster execution](cluster)
+- [Compiled AI in Caphe](compiled-ai)
+- [Local cluster deployments](deployments)
+- [Distributed execution](distributed)
+- [Documentation and wiki sync](documentation)
+- [Getting started](getting-started)
+- [Set up Caphe CI in another GitHub repository](github-ci)
+- [CPU-only inference](inference)
+- [Releasing Caphe](releasing)
+- [Roadmap](roadmap)
+- [Security model and limitations](security)
+- [Workflows and lockfiles](workflows)
