@@ -15,5 +15,6 @@
 - [CPU-only inference](inference)
 - [Releasing Caphe](releasing)
 - [Roadmap](roadmap)
+- [Scanner expansion plan](scanner-expansion-plan)
 - [Security model and limitations](security)
 - [Workflows and lockfiles](workflows)
