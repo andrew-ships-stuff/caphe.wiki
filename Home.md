@@ -3,6 +3,7 @@
 - [Scanner adapters](adapters)
 - [Architecture](architecture)
 - [Audit command](audit)
+- [Deploy Caphe on AWS](aws)
 - [Benchmarking](benchmarking)
 - [Command reference](cli)
 - [Cluster execution](cluster)
