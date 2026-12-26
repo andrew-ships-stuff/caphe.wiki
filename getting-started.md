@@ -17,7 +17,7 @@ make build-release    # embeds the checksum-pinned native runtime
 make install          # release build + pinned managed tools
 ```
 
-Release binaries embed a platform-specific pinned native runtime. Scanner executables are never embedded; install them with `caphe setup --install`, `make install-tools`, or your system package manager. Caphe discovers its managed tool directory automatically — no `PATH` edit is required.
+Ordinary release binaries embed a platform-specific pinned native runtime. Scanner executables are installed separately with `caphe setup --install`, `make install-tools` on macOS/Linux, or your package manager. Windows release archives include the native PowerShell managed installer. Caphe discovers its managed tool directory automatically — no `PATH` edit is required. See [platform support](platform-support) for scanner asset gaps and standalone availability.
 
 ## First audit
 
@@ -81,7 +81,9 @@ caphe report --format html --output caphe-report.html
 - [cli.md](cli) — every command and flag.
 - [workflows.md](workflows) — workflow YAML, bundled workflows, lockfiles.
 - [adapters.md](adapters) — scanner adapters and managed tool installation.
+- [platform-support.md](platform-support) — macOS, Linux, Windows, standalone, and Cloudflare support.
 - [inference.md](inference) — CPU model lifecycle, budgets, and the hypothesis boundary.
 - [cluster.md](cluster) and [deployments.md](deployments) — the same engine as a self-hosted service, plus Compose/Swarm/Minikube stacks.
+- [cloudflare.md](cloudflare) — Cloudflare Worker edge proxy for a separately hosted Caphe cluster API.
 - [github-ci.md](github-ci) — pull-request security review in another repository.
 - [security.md](security) — trust boundaries and limitations; read before scanning hostile repositories.
